@@ -143,9 +143,9 @@ jobs:
 
 ---
 
-## Scheduled MCP Registry Report Publishing
+## Manual MCP Registry Report Publishing
 
-The repository ships a ready-to-run workflow at `.github/workflows/mcp-registry-report.yml` for AX Score's MCP Registry quality surface. It runs on a weekly schedule and can also be started manually with `workflow_dispatch` inputs for `limit`, `page_size`, `concurrency`, `timeout`, and `registry`.
+Run `.github/workflows/mcp-registry-report.yml` manually with `workflow_dispatch` inputs for `limit`, `page_size`, `concurrency`, `timeout`, and `registry`. The repository needs a GitHub Pages site configured for GitHub Actions before the publishing job can succeed.
 
 The workflow performs the full publishing pipeline:
 
@@ -157,4 +157,4 @@ The workflow performs the full publishing pipeline:
 6. Builds a static `public/index.html` summary with links to the machine-readable, markdown, and manifest artifacts.
 7. Uploads the report bundle as a workflow artifact and deploys it to GitHub Pages.
 
-Set repository Pages to use GitHub Actions as the source before enabling the scheduled report. The workflow passes `GITHUB_TOKEN` to raise GitHub API limits for repository evidence during MCP audits; no extra token scopes are required.
+The workflow passes `GITHUB_TOKEN` to raise GitHub API limits for repository evidence during MCP audits; no extra token scopes are required.

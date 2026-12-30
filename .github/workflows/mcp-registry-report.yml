@@ -1,9 +1,6 @@
 name: MCP Registry AX Score Report
 
 on:
-  schedule:
-    # Publish a fresh official MCP Registry leaderboard every Monday at 08:00 UTC.
-    - cron: '0 8 * * 1'
   workflow_dispatch:
     inputs:
       limit:
