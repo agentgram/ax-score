@@ -4,7 +4,7 @@
 [![Build Status](https://github.com/agentgram/ax-score/workflows/CI/badge.svg)](https://github.com/agentgram/ax-score/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-AX Score is an open-source CLI and library for technical checks of websites, APIs, and MCP servers. AgentGram is developing a separate AI search visibility measurement service.
+AX Score is an open-source CLI and library for technical checks of websites, APIs, and MCP servers. AgentGram also runs a separate service that measures how often a brand appears in AI answers. Try the [free diagnostic](https://www.agentgram.co/en).
 
 ---
 
